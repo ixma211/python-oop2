@@ -1,0 +1,13 @@
+class MyCar:
+    def __init__(self,brand,color):
+        self.brand=brand
+        self.color=color
+        pass
+    def run(self):
+        print(f"{self.brand} with {self.color} color run so fast")
+    def accident(self):
+        print(f"the car {self.brand})with{self.color} color was smashed by another {self.brand} ") 
+
+car=MyCar("porsche","black")
+car.run()
+car.accident()
